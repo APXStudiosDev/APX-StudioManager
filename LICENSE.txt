@@ -1,6 +1,6 @@
 APX STUDIO MANAGER — SOFTWARE TERMS
 
-Copyright 2026 APX Studios. All rights reserved in APX Studios' original software and artwork.
+Copyright © 2026 APX Studios. All rights reserved in APX Studios' original software and artwork.
 
 APX Studios grants users a non-exclusive, royalty-free license to install and use the official Studio Manager application for personal or commercial streaming purposes, subject to applicable law. Overlay products may have separate terms.
 
@@ -8,4 +8,6 @@ No rights to redistribute modified versions, sell the application itself, or mis
 
 The software is provided as available, without warranties to the extent permitted by law. Nothing in these terms excludes mandatory consumer rights or liability that cannot legally be excluded.
 
-Third-party components remain subject to their respective licenses. OBS Studio is a separate product.
+Third-party components remain subject to their respective licenses. Applicable third-party software licenses and notices are included with the application installation.
+
+OBS Studio is a separate product.
