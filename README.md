@@ -62,7 +62,11 @@ APX Studio Manager is currently distributed without an Authenticode signature. W
 
 Applicable third-party license documents and software notices are included with the installation.
 
----
+## Documentation
+
+- [Software Licensing Terms](LICENSE.txt)
+- [Privacy Policy](PRIVACY.md)
+- [Support and Troubleshooting](SUPPORT.md)
 
 **APX Studios**
 
