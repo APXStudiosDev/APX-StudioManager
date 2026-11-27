@@ -1,34 +1,71 @@
-<p align="center"><img src="assets/APX.png" width="240" alt="APX Studios"></p>
-
 # APX Studio Manager
 
-**Your streaming overlays. One manager.**
+**Develop. Innovate. Distribute.**
 
-APX Studio Manager is a Windows desktop application for installing and managing compatible APX overlay products for OBS Studio.
+APX Studio Manager is the official desktop application from APX Studios, providing a centralized platform for installing, managing and maintaining professional overlay products for OBS Studio.
 
-[View official releases](https://github.com/APXStudiosDev/APX-StudioManager/releases)
+[![Download APX Studio Manager](https://img.shields.io/badge/Download-APX%20Studio%20Manager-A000FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/APXStudiosDev/APX-StudioManager/releases/latest)
+
+---
+
+## Overview
+
+Designed for content creators and streamers, APX Studio Manager simplifies product installation, maintenance and OBS integration through a dedicated Windows desktop experience.
 
 ## Features
 
-- Import publisher-signed `.apx` overlay packages.
-- Manage multiple compatible overlay products in one library.
-- Install live and test OBS scene collections.
-- Apply product updates while retaining supported settings.
-- Queue verified packages while OBS is running and apply them after closing OBS.
-- Manage product recovery and removal.
+- Centralized APX Studios product library
+- Publisher-verified product packages
+- Automated OBS scene collection integration
+- Product installation and updates
+- Product repair and recovery
+- Configurable product and backup storage
+- Native Windows installation and uninstallation
+- Manual application update checking
 
-## Requirements
+## Download
 
-- Compatible 64-bit Windows PC (Windows 10 or 11 intended; see release notes for tested configurations).
-- OBS Studio installed separately.
-- A compatible APX overlay package, supplied separately.
+Download the latest official release from the [Releases page](https://github.com/APXStudiosDev/APX-StudioManager/releases/latest).
 
-## Getting started
+The official installer is named:
 
-Download the installer from the official Releases page when a release is available. The application is currently distributed without a trusted Windows code-signing certificate. Windows may warn about or block unsigned software. Do not disable security protections.
+**APX-Studio-Manager-Setup.exe**
 
-See [Installation](INSTALLATION.md), [Privacy](PRIVACY.md), [Support](SUPPORT.md) and [Software terms](LICENSE.txt).
+## System requirements
 
-This repository contains public documentation and distribution releases only. Application source code is not published here.
+- Compatible 64-bit Windows operating system
+- OBS Studio for overlay integration
+- Internet access for downloading releases and checking for updates
 
-Developed by **APX Studios**. Not affiliated with OBS Studio or its developers.
+The required .NET runtime components are included with the installer.
+
+## Installation
+
+1. Download the official installer.
+2. Close OBS Studio and any running instance of APX Studio Manager.
+3. Run the installer and follow the installation instructions.
+4. Launch APX Studio Manager.
+
+## Updates
+
+Application updates are distributed through the official APX Studios GitHub repository.
+
+Use the built-in update checker to check for new application releases.
+
+## Software distribution
+
+APX Studio Manager is proprietary software developed and distributed by APX Studios.
+
+This repository serves as the official public software distribution platform.
+
+APX Studio Manager is currently distributed without an Authenticode signature. Windows may display an unknown-publisher warning.
+
+Applicable third-party license documents and software notices are included with the installation.
+
+---
+
+**APX Studios**
+
+Develop. Innovate. Distribute.
+
+Copyright © 2026 APX Studios. All rights reserved.
